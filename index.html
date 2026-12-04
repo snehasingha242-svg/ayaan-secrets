@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Secret for Ayaan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="hearts-container" id="hearts-container"></div>
+
+  <main class="website">
+
+    <!-- SCREEN 1: THE WELCOME -->
+    <section class="screen active" id="screen-1">
+      <div class="content">
+        <p class="small-text">A little something for you...</p>
+        <h1>Hello, Ayaan.. are you there</h1>
+
+        <div class="button-group">
+          <button class="main-button" onclick="goToScreen(2)">YES</button>
+          <button class="main-button" onclick="goToScreen(2)">YESSSSSSS</button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SCREEN 2: THE SECRET DATE -->
+    <section class="screen" id="screen-2">
+      <div class="content">
+        <p class="small-text">IDENTITY VERIFICATION</p>
+
+        <h2 id="typing-message"></h2>
+
+        <form id="date-form">
+          <input
+            type="text"
+            id="date-input"
+            placeholder="DD/MM/YYYY"
+            autocomplete="off"
+            required
+          >
+
+          <button class="main-button" type="submit">SUBMIT</button>
+        </form>
+
+        <p id="access-message" class="message"></p>
+      </div>
+    </section>
+
+
+    <!-- SCREEN 3: ACCESS GRANTED -->
+    <section class="screen" id="screen-3">
+      <div class="content">
+        <p class="success-text">ACCESS GRANTED.</p>
+        <h2>Okay, now you're ready......</h2>
+        <button class="main-button" onclick="goToScreen(4)">
+          CONTINUE
+        </button>
+      </div>
+    </section>
+
+
+    <!-- SCREEN 4: THE ENVELOPE -->
+    <section class="screen" id="screen-4">
+      <div class="content">
+        <p class="small-text">ONE LAST THING...</p>
+
+        <button class="envelope-button" id="envelope-button" onclick="openLetter()">
+          <span class="envelope">💌</span>
+          <span class="envelope-caption">TAP ME IF YOU DARE</span>
+        </button>
+      </div>
+    </section>
+
+
+    <!-- SCREEN 5: THE LETTER -->
+    <section class="screen" id="screen-5">
+      <div class="content letter-content">
+        <p class="small-text">A little note for you</p>
+
+        <h2 class="letter-heading">Dear Ayaan,</h2>
+
+        <p class="letter-message">
+          I miss you. Hope you know you're really cute and may Allah bless you.
+        </p>
+
+        <p class="signature">- Your baby</p>
+
+        <button class="main-button replay-button" onclick="restartWebsite()">
+          REPLAY
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
